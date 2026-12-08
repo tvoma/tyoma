@@ -3,6 +3,7 @@ import { Header } from '@/components/header'
 import { projects } from '@/lib/factory'
 import Jumbotron from '@/components/jumbotron'
 import { mapProjects } from './mapper'
+import CallToAction from '@/components/call-to-action'
 
 export const metadata = {
   title: 'Projects - Tyoma\'s Portfolio',
@@ -23,6 +24,12 @@ export default function Projects() {
                 <br />
             </Jumbotron>
             { mapProjects(projects) }
+            <CallToAction
+                title='hello@tyoma.co'
+                subTitle='Something in mind ?'
+                href='mailto:hello@tyoma.co'
+            />
+            <br />
         </Wrapper>
     )
 }

@@ -11,7 +11,6 @@ export default function Home() {
                 <Header />
                 <Jumbotron title='developer.js'>
                     <p>&gt; Fullstack Software Developer (JavaScript / TypeScript & Node.js)</p>
-                    <p>&gt; status : open to new missions</p>
                 </Jumbotron>
                 <About />
             </Wrapper>

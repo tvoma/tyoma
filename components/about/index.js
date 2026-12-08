@@ -13,8 +13,13 @@ export default function About() {
                     picked up <em>PHP</em> as my first real language, then kept learning through more formal studies, 
                     eventually landing on the <em>JavaScript</em> ecosystem. I&apos;ve been freelancing since 2021.
                 </p>
+                <p>This portfolio is a test bench for my side projects. I try things, break things, and keep what holds up.</p>
             </div>
-            <CallToAction />
+            <CallToAction
+                title='My projects'
+                subTitle='Check out what I&apos;ve built'
+                href='/projects'
+            />
         </div>
     )
 }

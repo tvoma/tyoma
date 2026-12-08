@@ -10,7 +10,7 @@ export default function Home() {
             <Wrapper>
                 <Header />
                 <Jumbotron title='developer.js'>
-                    <p>&gt; Fullstack Software Engineer</p>
+                    <p>&gt; Fullstack Software Developer (JavaScript / TypeScript & Node.js)</p>
                     <p>&gt; status : open to new missions</p>
                 </Jumbotron>
                 <About />

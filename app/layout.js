@@ -4,7 +4,7 @@ import './globals.css'
 
 export const metadata = {
   	metadataBase: new URL('https://tyoma.co'),
-  	title: 'Tyoma\'s Portfolio - Fullstack Software Developer freelance based in France',
+  	title: 'Tyoma\'s Portfolio - Fullstack Software Developer based in France',
   	description: 'Fullstack Software Developer based in France. JavaScript / TypeScript developer. React / Next.js Expert.',
   	openGraph: {
 		title: 'Tyoma\'s Portfolio - Fullstack Software Developer',

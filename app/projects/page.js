@@ -7,10 +7,10 @@ import CallToAction from '@/components/call-to-action'
 
 export const metadata = {
   title: 'Projects - Tyoma\'s Portfolio',
-  description: 'All my personal projects - Fullstack JavaScript Developer',
+  description: 'All my personal projects - Fullstack Software Developer',
   openGraph: {
     title: 'Projects - Tyoma\'s Portfolio',
-    description: 'All my personal projects - Fullstack JavaScript Developer',
+    description: 'All my personal projects - Fullstack Software Developer',
     url: 'https://tyoma.co/projects',
   },
 }

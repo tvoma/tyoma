@@ -4,19 +4,19 @@ import './globals.css'
 
 export const metadata = {
   	metadataBase: new URL('https://tyoma.co'),
-  	title: 'Tyoma\'s Portfolio - Fullstack Software Developer based in France',
+  	title: 'Tyoma - Fullstack Software Developer based in France',
   	description: 'Fullstack Software Developer based in France. JavaScript / TypeScript developer. React / Next.js Expert.',
   	openGraph: {
-		title: 'Tyoma\'s Portfolio - Fullstack Software Developer',
+		title: 'Tyoma - Fullstack Software Developer',
 		description: 'Fullstack Software Developer based in France. React / Next.js Expert.',
 		url: 'https://tyoma.co',
-		siteName: "Tyoma's Portfolio",
+		siteName: "Tyoma",
 		locale: 'en_GB',
 		type: 'website',
 	},
   	twitter: {
 		card: 'summary_large_image',
-		title: 'Tyoma\'s Portfolio - Fullstack Software Developer',
+		title: 'Tyoma - Fullstack Software Developer',
 		description: 'Fullstack Software Developer based in France. React / Next.js Expert.'
 	},
 }
